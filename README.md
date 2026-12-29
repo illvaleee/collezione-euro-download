@@ -2,7 +2,7 @@
 
 *La tua collezione di monete euro (prima si chiamava "Collezione Euro").*
 
-Ultima versione: **1.0.88** (27/12/2026)
+Ultima versione: **1.0.89** (29/12/2026)
 
 ### [⬇️ Scarica l'app](https://github.com/illvaleee/collezione-euro-download/raw/main/Eurodex.apk)
 
