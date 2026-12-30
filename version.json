@@ -1,1 +1,16 @@
-{"code": 99, "version": "1.0.98", "date": "2026-12-30", "apk": "CollezioneEuro-1.0.98.apk", "size": 42194428, "sha256": "cf306aaacc745ab7644397a47354584ac82d94ab8af85c7811003d3d800c5bba", "hash": "2ac8a4e1b2e942f8", "stat": {"monete": 1019, "pezzi": 9968, "foto": 1000}, "note": "L'app registra gli errori interni, così i problemi si possono diagnosticare"}
+{
+    "code":  99,
+    "version":  "1.0.98",
+    "date":  "2026-12-30",
+    "apk":  "CollezioneEuro-1.0.98.apk",
+    "apk_url":  "https://github.com/illvaleee/eurodex-rilasci/releases/latest/download/CollezioneEuro.apk",
+    "size":  42194428,
+    "hash":  "2ac8a4e1b2e942f8",
+    "apk_sha256":  "cf306aaacc745ab7644397a47354584ac82d94ab8af85c7811003d3d800c5bba",
+    "stat":  {
+                 "monete":  1019,
+                 "pezzi":  9968,
+                 "foto":  1000
+             },
+    "note":  "L\u0027app registra gli errori interni, così i problemi si possono diagnosticare"
+}
